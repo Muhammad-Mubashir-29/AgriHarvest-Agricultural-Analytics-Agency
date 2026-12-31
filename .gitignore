@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# React
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# Machine Learning
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
